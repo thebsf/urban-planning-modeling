@@ -1,0 +1,34 @@
+# Keep local projects and audit reports out of source control
+/out/
+/build/
+/_work/
+*.blend
+*.blend[0-9]*
+*.blend@
+*.glb
+*.gltf
+*.fbx
+*.dxf
+*.dwg
+*.shp
+*.shx
+*.dbf
+*.geojson
+*.gpkg
+*.tif
+*.tiff
+*.exr
+*.json
+!references/*.example.json
+
+# Python, secrets and editor files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

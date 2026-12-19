@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="370" viewBox="0 0 1140 370" role="img" aria-labelledby="t d">
+  <title id="t">街坊白模的步行空间比选</title>
+  <desc id="d">房屋 B 西移五米后，原三米宽步行带与西墙相交。将中心线西移两米后，步行带重新避开建筑。</desc>
+  <defs>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" stroke="#dce4e1" fill="none"/></pattern>
+    <pattern id="cross" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M0 5L5 0" stroke="#94382a" stroke-width="2"/></pattern>
+    <style>
+      text{font-family:system-ui,"Microsoft YaHei",sans-serif;fill:#1c3841}
+      .num{font-weight:700;fill:#39776c;font-size:14px}
+      .head{font-size:21px;font-weight:650}
+      .note{font-size:15px}
+      .id{font-size:13px;fill:#fff;font-weight:bold}
+    </style>
+  </defs>
+  <rect width="1140" height="370" fill="#f6f7f3" rx="14"/>
+  <path d="M380 24V346M760 24V346" stroke="#c7d3ce"/>
+  <g transform="translate(30 0)">
+    <text class="num" y="36">01</text>
+    <text class="head" y="67">原方案</text>
+    <rect x="0" y="88" width="320" height="184" fill="url(#grid)"/>
+    <g transform="translate(18 254)">
+      <path d="M0 0H156V-48H60V-120H0Z" fill="#304c59"/>
+      <text class="id" x="15" y="-18">A-01</text>
+      <rect x="210" y="-150" width="72" height="138" fill="#637e86"/>
+      <path d="M246 -150V-12" stroke="#b9cccd" stroke-width="2"/>
+      <text x="223" y="-74" class="id" stroke="#637e86" stroke-width="4" paint-order="stroke">B-01</text>
+      <rect x="171" y="-132" width="18" height="120" fill="#137664" fill-opacity=".22" stroke="#137664"/>
+      <path d="M180 -132V-12" stroke="#137664" stroke-width="2" stroke-dasharray="5 3"/>
+    </g>
+    <text y="307" class="note">楼间距 9 m，步行带与楼体分离</text>
+    <text y="338" style="fill:#137664;font-weight:600;font-size:14px">3 m   /   未检出相交</text>
+  </g>
+  <g transform="translate(410 0)">
+    <text class="num" y="36">02</text>
+    <text class="head" y="67">B 向西移 5 m</text>
+    <rect x="0" y="88" width="320" height="184" fill="url(#grid)"/>
+    <g transform="translate(18 254)">
+      <path d="M0 0H156V-48H60V-120H0Z" fill="#304c59"/>
+      <text class="id" x="15" y="-18">A-01</text>
+      <rect x="180" y="-150" width="72" height="138" fill="#637e86"/>
+      <path d="M216 -150V-12" stroke="#b9cccd" stroke-width="2"/>
+      <text x="193" y="-74" class="id" stroke="#637e86" stroke-width="4" paint-order="stroke">B-01</text>
+      <rect x="171" y="-132" width="18" height="120" fill="#bb4d30" fill-opacity=".22" stroke="#bb4d30"/>
+      <path d="M180 -132V-12" stroke="#bb4d30" stroke-width="2" stroke-dasharray="5 3"/>
+      <rect x="180" y="-132" width="9" height="120" fill="url(#cross)"/>
+    </g>
+    <text y="307" class="note">楼间距 4 m，步行带与楼体重叠 1.5 m</text>
+    <text y="338" style="fill:#bb4d30;font-weight:600;font-size:14px">3 m   /   发现冲突</text>
+  </g>
+  <g transform="translate(790 0)">
+    <text class="num" y="36">03</text>
+    <text class="head" y="67">步行带向西移 2 m</text>
+    <rect x="0" y="88" width="320" height="184" fill="url(#grid)"/>
+    <g transform="translate(18 254)">
+      <path d="M0 0H156V-48H60V-120H0Z" fill="#304c59"/>
+      <text class="id" x="15" y="-18">A-01</text>
+      <rect x="180" y="-150" width="72" height="138" fill="#637e86"/>
+      <path d="M216 -150V-12" stroke="#b9cccd" stroke-width="2"/>
+      <text x="193" y="-74" class="id" stroke="#637e86" stroke-width="4" paint-order="stroke">B-01</text>
+      <rect x="159" y="-132" width="18" height="120" fill="#137664" fill-opacity=".22" stroke="#137664"/>
+      <path d="M168 -132V-12" stroke="#137664" stroke-width="2" stroke-dasharray="5 3"/>
+    </g>
+    <text y="307" class="note">楼间距仍为 4 m，两侧各留 0.5 m</text>
+    <text y="338" style="fill:#137664;font-weight:600;font-size:14px">3 m   /   未检出相交</text>
+  </g>
+</svg>

@@ -1,0 +1,4 @@
+interface:
+  display_name: "规划与建筑三维建模"
+  short_description: "从图纸、影像与照片生成可编辑的城市、街区和建筑模型，校核方案与步行空间"
+  default_prompt: "使用 $urban-planning-modeling 对照总平、影像和效果图，在 Blender 中建立带材质的街区模型，分开现状和方案并验证步行通道。"

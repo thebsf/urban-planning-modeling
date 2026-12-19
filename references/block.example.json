@@ -1,0 +1,29 @@
+{
+  "units": "m",
+  "frame": "示例街坊的西南角为原点，X 向东、Y 向北，Z 相对于设计地坪",
+  "buildings": [
+    {
+      "id": "A-01",
+      "parcel": "A",
+      "source": "虚构总平 A-01，层高按演示值推定",
+      "estimated": true,
+      "xy": [[0, 0], [26, 0], [26, 8], [10, 8], [10, 20], [0, 20]],
+      "base_z": 0.25,
+      "floors": 3,
+      "floor_height": 3.6,
+      "roof": "flat"
+    },
+    {
+      "id": "B-01",
+      "parcel": "B",
+      "source": "虚构设计条件 B-01，设定檐高及脊向",
+      "estimated": false,
+      "xy": [[35, 2], [47, 2], [47, 25], [35, 25]],
+      "base_z": 0,
+      "eave_height": 8.2,
+      "roof": "gable",
+      "ridge_edge": 1,
+      "rise": 3.1
+    }
+  ]
+}

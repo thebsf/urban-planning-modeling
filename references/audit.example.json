@@ -1,0 +1,11 @@
+{
+  "scene": "Massing",
+  "rules": [{"property": "building_id", "min": 2, "max": 2}],
+  "require_materials": true,
+  "require_camera": true,
+  "packed_only": true,
+  "routes": [
+    {"id":"中间小巷","xy":[[30,2],[30,22]],"width":3,"z":[0.4,2.3]},
+    {"id":"斜巷","xy":[[13,9.5],[27,19]],"width":2,"z":[0.4,2.3]}
+  ]
+}
